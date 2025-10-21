@@ -1,0 +1,37 @@
+<!-- 5) Capas y superposición
+Utilizar la superposición de elementos para construir efectos visuales creativos.
+Actividad:
+• Crea una cuadrícula de 2x2.
+• Ubica una imagen y un texto en la misma celda mediante las propiedades grid-row y grid-
+column.
+• Ajusta su posición con z-index. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/Ejercicio5.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container capas">
+        <div class="item">
+            <p>items 1</p>
+        </div>
+        <div class="item">
+            <p>items 2</p>
+        </div>
+        <div class="item imagen">
+            <img src="https://picsum.photos/200/300" alt="imagem" class="imagen-lorem">
+            <p class="imagen-texto">Lorem ipsum dolor sit amet consectetur adipisicing elit. In, labore.</p>
+        </div>
+        <div class="item">
+            <p>items 4</p>
+        </div>
+        <div class="item">
+            <p>items 5</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* .conteiner siendo mi caja padre sera quien tenga las reglas de mi grid */
+.container{
+    display: grid;
+    grid-template-areas: "header header header"
+                        "aside main noticias"
+                        "footer footer footer";
+}
+
+/* Cada uno de las partes de la pagina les boy asignando su respectiva ubicaion o area */
+.encabezado{
+    height: 20vh;
+    text-align: center;
+    grid-area: header;
+    background-color: yellowgreen;
+}
+
+.aside{
+    height: 60vh;
+    text-align: center;
+    grid-area: aside;
+    background-color: skyblue;
+}
+
+.contenido-p{
+    height: 60vh;
+    text-align: center;
+    grid-area: main;
+    background-color: gray;
+}
+
+.noticias{
+    height: 60vh;
+    text-align: center;
+    grid-area: noticias;
+    background-color: steelblue;
+}
+
+.footer{
+    height: 20vh;
+    text-align: center;
+    grid-area: footer;
+    background-color: crimson;
+}

@@ -1,0 +1,7 @@
+@import url(style.css);
+
+.propiedad-basica{
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: repeat(2, 400px);
+}

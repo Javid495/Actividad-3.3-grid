@@ -1,0 +1,25 @@
+@import url(style.css);
+
+.titulo{
+    position: absolute;
+    top: 0;
+    margin-top: 10px;
+}
+
+.responsive{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px, 1fr));
+
+    gap: 10px; 
+    justify-items: center;
+    align-items: center;
+}
+
+.items{
+    border-radius: 10px;
+}
+
+.item-imagen{
+    object-fit: contain;
+    height: 200px;
+}

@@ -1,0 +1,31 @@
+@import url(style.css);
+
+/* Para realizar las superposiciones de los elementos position o el posicionamiento es nuestro mejor aliado */
+.capas{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 5px;
+    position: relative;
+
+}
+
+.imagen{
+    display: flex;
+    justify-self: center;
+    align-self: center;
+    position: absolute;    
+    z-index: 2;
+}
+
+.imagen-lorem{
+    object-fit: contain;
+}
+
+.imagen-texto{
+    position: absolute;
+    padding: 10px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    z-index: 1;
+}

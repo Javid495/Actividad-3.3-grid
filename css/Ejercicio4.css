@@ -1,0 +1,26 @@
+@import url(style.css);
+
+.grid-flow{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 1fr 300px;
+    /* Grid auto-flow: row es la funcion que viene por defecto en la grid organizando los elementos por fila */
+    /* grid-auto-flow: row; */
+
+    /* Grid auto-flow: column organiara las celdas de la grid en columnas de arriba hacia abajo */
+    /* grid-auto-flow: column; */
+
+    /* Por parte del dense buscara relleanar los espacios vacios que puedan llegarse a generar en la grid */
+    grid-auto-flow: dense;
+
+}
+
+.item:nth-child(1){
+    grid-row: span 1;
+    grid-column: span 2;
+}
+
+.item:nth-child(2){
+    grid-row: span 2;
+    grid-column: span 2;
+}

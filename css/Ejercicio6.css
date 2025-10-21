@@ -1,0 +1,22 @@
+@import url(style.css);
+
+.alinamiento{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
+    gap: 5px;
+    
+    justify-content: center; /* alinea el contenido dentro del contenedor padre en el eje x */
+    align-content: center; /* alinea el contenido dentro del contenedor padre en el eje y*/
+    justify-items: center; /* alinea el contenido dentro de la celda en el eje x */
+    align-items: center; /* alinea el contenido dentro de la celda padre en el eje y */
+}
+
+.item{
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    
+}
